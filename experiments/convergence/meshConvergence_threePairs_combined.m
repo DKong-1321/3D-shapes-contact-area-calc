@@ -20,14 +20,9 @@
 clear; clc; close all;
 
 %% ===================== PATHS =====================
-scriptDir = fileparts(mfilename('fullpath'));
-if exist(fullfile(scriptDir,'model'),'dir')
-    projectRoot = scriptDir;
-else
-    projectRoot = fileparts(scriptDir);
-end
+projectRoot = project_root();
 modelDir = fullfile(projectRoot,'model');
-figDir   = scriptDir;
+figDir   = fullfile(projectRoot,'results','figures');
 
 cubeStl   = fullfile(modelDir,'50mm cube 4 iterations.stl');
 sphereStl = fullfile(modelDir,'50mm diameter sphere.stl');
