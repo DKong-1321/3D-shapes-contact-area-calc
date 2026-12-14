@@ -50,8 +50,8 @@ assert(exist(hemiHoleStl,'file')==2,   'Hemi-hole STL not found: %s', hemiHoleSt
 fprintf('STLs:\n  Sphere:    %s\n  Hemi-hole: %s\n\n', sphereStlFine, hemiHoleStl);
 
 %% ======================= SETTINGS =======================
-tol == 0.20;          % (label only; penetration method doesn't use tol band)
-zEps == -0.2;         % mm. 0 means just-touch bottom; negative pushes INTO cavity for a patch.
+tol = 0.20;          % (label only; penetration method doesn't use tol band)
+zEps = -0.2;         % mm. 0 means just-touch bottom; negative pushes INTO cavity for a patch.
 
 opts = struct();
 opts.tol = tol;

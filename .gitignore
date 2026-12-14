@@ -3,3 +3,20 @@
 .DS_Store
 # Lab optical tracking library (not redistributed)
 external/
+
+# Specimen / lab data and run outputs: keep local, never commit
+OpticalTracking-dev*/
+kinematics*/
+native/
+MMO-*/
+model/MMO*
+out_*/
+mc_out/
+results_convergedSTL/
+results_figs/
+/*.png
+/*.csv
+/*.xlsx
+/*.mat
+/*.mp4
+/*.gif
