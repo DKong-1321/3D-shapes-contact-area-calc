@@ -27,7 +27,7 @@
 % the raw digitisation-step transforms. Pose angles are averaged over the
 % static hold of each session for stability.
 %
-% Requires on path (in OpticalTracking-dev-3/lib, package +Knee):
+% Requires on path (in external/OpticalTracking/lib, package +Knee):
 %   Knee.grood_and_suntay, rotationsAndTranslations, ucross
 %
 % Output: digitisation_error_GS.xlsx  (Points, Angles, ContactArea, Summary,
