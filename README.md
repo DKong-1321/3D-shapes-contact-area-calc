@@ -26,7 +26,7 @@ The project estimates **patellofemoral joint (PFJ) contact area through the flex
 | Lateral-to-medial contact ratio at 0° flexion | 2.48 |
 | Contact patch migration with flexion | superior, consistent with in-vivo literature |
 
-**Main limitation.** Cartilage approximated by dilating CT bone masks under-represented the trochlear groove at high flexion. This motivates my follow-on project, [ranking cartilage reconstruction error in PFJ FE models](https://github.com/DKong-1321/pfj-cartilage-error-ranking).
+**Main limitation.** Cartilage approximated by dilating CT bone masks under-represented the trochlear groove at high flexion. This is the motivation for my proposed PhD research.
 
 <!-- Add 1–2 figures here, e.g. results/figures/sphere_in_groove_contact.png and a contact-area-vs-flexion plot -->
 
