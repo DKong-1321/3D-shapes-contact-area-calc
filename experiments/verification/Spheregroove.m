@@ -42,7 +42,7 @@ fprintf('Model dir:    %s\n\n', modelDir);
 
 %% ======================= FILES =======================
 sphereStlFine = fullfile(modelDir,'Sphere 50mm diameter 3 it.stl');      % MOVING
-hemiHoleStl   = fullfile(modelDir,['hemisphere groove 50mm dia' ....stl']);      % FIXED
+hemiHoleStl   = fullfile(modelDir,'hemisphere groove 50mm dia.stl');     % FIXED
 
 assert(exist(sphereStlFine,'file')==2, 'Sphere STL not found: %s', sphereStlFine);
 assert(exist(hemiHoleStl,'file')==2,   'Hemi-hole STL not found: %s', hemiHoleStl);
